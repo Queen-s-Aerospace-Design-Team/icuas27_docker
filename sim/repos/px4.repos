@@ -1,0 +1,11 @@
+# Pinned as of 2026-10-20 (rulebook + sim package release)
+
+repositories:
+  px4_firmware:
+    type: git
+    url: https://github.com/LASER-Robotics/px4_firmware-ROS2-.git
+    version: 559b693cfa399061f3a01d3df9fd3833b17dc0a6   # release/1.15
+  micro_xrce_dds_agent:
+    type: git
+    url: https://github.com/LASER-Robotics/Micro-XRCE-DDS-Agent.git
+    version: 8a1bfec3bf1bb0c4d0a0dc445c916e7ae36b68ab   # lus/stable
