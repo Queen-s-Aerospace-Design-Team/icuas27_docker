@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # ICUAS 2027 simulation image: LASER UAV System + Crazyflie overlay
 
-FROM osrf/ros:humble-desktop
+FROM ros:humble-ros-base
 
 ENV ROS_DISTRO=humble \
     DEBIAN_FRONTEND=noninteractive \
@@ -38,6 +38,7 @@ RUN apt-get update && apt-get install -y \
     gosu \
     gazebo \
     libgazebo-dev \
+    ros-humble-desktop \
     ros-humble-gazebo-ros-pkgs \
     protobuf-compiler \
     libprotobuf-dev \
