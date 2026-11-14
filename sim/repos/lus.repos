@@ -1,6 +1,10 @@
-# Pinned as of 2026-10-20: the version laser_crazyflie was written against.
-# LASER restructured planners/managers on 2026-10-29/30, which the overlay doesn't match.
+# Pinned as of 2026-11-14: LUS after the planning/control split (2026-10-29),
+# matching laser_crazyflie 0944388 (2026-11-07), which was tested against these versions.
 # vio-s and lio-s are left out: sim uses ground truth, the real race uses mocap.
+#
+# laser_uav_planners and laser_uav_mappings download nested repos with gitman,
+# which vcs doesn't run. Those repos are listed here instead, cloned to the same
+# .gitman/<name> folders gitman would use, so the symlinks in ros_packages/ resolve.
 
 repositories:
   laser_uav_system/ros_packages/px4_msgs:
@@ -10,48 +14,64 @@ repositories:
   laser_uav_system/ros_packages/laser_msgs:
     type: git
     url: https://github.com/LASER-Robotics/laser_msgs.git
-    version: 9652877ca20dc1ea2ae224aba3e773e21723d5fd   # stable
+    version: a32af870a6291726af9c3613851d8b38384d5eea   # stable
   laser_uav_system/ros_packages/laser_uav_lib:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_lib.git
-    version: 561ccfcd29e50b6fe33d3ea2a7df471f83ad69da   # stable
+    version: 12901eaff3bfc042a7d95f946ae33defbb918f86   # stable
   laser_uav_system/ros_packages/laser_uav_hw_api:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_hw_api.git
-    version: 59378fe224b15271db0d0a0f5b8afbe7df1c2fe9   # stable
+    version: 2e19290bab65461e1af2a6c7ca624a6b0e92591a   # stable
   laser_uav_system/ros_packages/laser_uav_managers:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_managers.git
-    version: 7a1964bdd01d6bda6bcd40abcd1252428ed1431b   # stable
+    version: 277a3c9f7d161d8335afa72df75a6cd869491680   # stable
   laser_uav_system/ros_packages/laser_uav_controllers:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_controllers.git
-    version: acaf63b499110acdb90ee3030fd637eb320b415a   # stable
+    version: fca756ad4c2113077ca4000b3103af787b92eeeb   # stable
   laser_uav_system/ros_packages/laser_uav_estimators:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_estimators.git
-    version: 5ddc17d9f748bf2c5e58bf44569ce7f08597e626   # stable
+    version: 21b8b58ab7abe89c9a825b344cf7c2c6300df975   # stable
   laser_uav_system/ros_packages/laser_uav_planners:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_planners.git
-    version: 211fbf4e8b56d8a9b6f9415d0579c984f414f7b1   # stable
+    version: 8aa841c1676601d73cfaa1873685dd6947a4204c   # stable
+  laser_uav_system/ros_packages/laser_uav_planners/.gitman/pmm_planner:
+    type: git
+    url: https://github.com/LASER-Robotics/pmm_uav_planner.git
+    version: 98ecebd784d874ddbf3e28ffff606e0ba2d39f1d   # stable (gitman in laser_uav_planners)
+  laser_uav_system/ros_packages/laser_uav_planners/.gitman/super_planner:
+    type: git
+    url: https://github.com/LASER-Robotics/super_planner.git
+    version: 39b80ac446b8ad79f9c3af053aac2ad1c5e36f8c   # stable (gitman in laser_uav_planners)
+  laser_uav_system/ros_packages/laser_uav_mappings:
+    type: git
+    url: https://github.com/LASER-Robotics/laser_uav_mappings.git
+    version: b965f2b6a8f649a7d1d6c686429a1c921646074e   # stable (needed by super_planner)
+  laser_uav_system/ros_packages/laser_uav_mappings/.gitman/rog_map:
+    type: git
+    url: https://github.com/LASER-Robotics/rog_map.git
+    version: 138019afb580f7d40fb437db04f96ab2f24f0a64   # stable (gitman in laser_uav_mappings)
   laser_uav_system/ros_packages/laser_uav_imu_filter:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_imu_filter.git
-    version: 8dc71d88c8b1f69278a4e3c2eb690cae7fe1efce   # stable
+    version: 93af8865f6812146d73487478c7b45db886c1a03   # stable
   laser_uav_system/ros_packages/laser_uav_simulation:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_simulation.git
-    version: 7162d93e4b00c79227fc020d46fbf2b5c6abf858   # stable
+    version: d9f1be869a32104d0cfd855b468d2c10c0116771   # stable
   laser_uav_system/ros_packages/laser_gazebo_resources:
     type: git
     url: https://github.com/LASER-Robotics/laser_gazebo_resources.git
-    version: 4aae76618ce819c532accdb8da271aae92aca352   # stable
+    version: dc0d250317d9b69bf25eab40b1f74656b2615579   # stable
   laser_uav_system/ros_packages/laser_uav_tui:
     type: git
     url: https://github.com/LASER-Robotics/laser_uav_tui.git
-    version: 7030d80c6357302ee790131a35552723a6c495ea   # stable
+    version: a29eede2044ea233b5ceff61c43590fa8bae97de   # stable
   laser_crazyflie:
     type: git
     url: https://github.com/laser-robotics-research/laser_crazyflie.git
-    version: 05f55a5cff530c12dccfcf17a288d7a5ea02b258   # main
+    version: 0944388bd22c32618f12130811fe55f32c90a2c0   # main
