@@ -42,7 +42,7 @@ repositories:
   laser_uav_system/ros_packages/laser_uav_planners/.gitman/pmm_planner:
     type: git
     url: https://github.com/LASER-Robotics/pmm_uav_planner.git
-    version: 98ecebd784d874ddbf3e28ffff606e0ba2d39f1d   # stable (gitman in laser_uav_planners)
+    version: 7ef65b20db7adefd54700cdb2071d4768455ce80   # stable (gitman in laser_uav_planners)
   laser_uav_system/ros_packages/laser_uav_planners/.gitman/super_planner:
     type: git
     url: https://github.com/LASER-Robotics/super_planner.git
